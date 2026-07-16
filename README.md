@@ -6,7 +6,7 @@ Web-based Inventory Control System developed to manage raw material inventory fo
 
 ## 📖 Overview
 
-This application was developed as a final project to improve raw material inventory management at **PT Barokah Arsakha Putra**. The system helps warehouse staff monitor inventory levels, calculate optimal order quantities, and determine reorder timing to reduce inventory costs while preventing stock shortages or overstocking. :contentReference[oaicite:1]{index=1}
+This application was developed as a final project to improve raw material inventory management at **PT Barokah Arsakha Putra**. The system helps warehouse staff monitor inventory levels, calculate optimal order quantities, and determine reorder timing to reduce inventory costs while preventing stock shortages or overstocking. 
 
 ---
 
