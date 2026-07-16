@@ -16,7 +16,7 @@ This application was developed as a final project to improve raw material invent
 - Implement the Economic Order Quantity (EOQ) method.
 - Assist warehouse staff in determining optimal purchase quantities.
 - Reduce inventory holding costs.
-- Prevent stock shortages and excess inventory. :contentReference[oaicite:2]{index=2}
+- Prevent stock shortages and excess inventory. 
 
 ---
 
