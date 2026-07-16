@@ -1,0 +1,12 @@
+1 Barang 1 Rule => done
+Tabel barang relasi tabel rule => done
+ROP di modal detail => done
+format currency modal barang => done
+add span to safety stok & rop => done
+eoq sisa -1 setiap pembelian (untuk setiap barang) => done
+eoq capaian = adalah penggunaan_tahun / eoq => done
+user role (3 user + admin)
+(user produksi) permintaan barang ke gudang
+(user gudang) melihat permintaan
+(user gudang) mengubah status (barang)
+(user produksi) mengetahui status
